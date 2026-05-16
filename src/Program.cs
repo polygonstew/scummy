@@ -18,12 +18,12 @@ namespace TreeWriter
             }
 
             //write tree
-            using (StreamWriter writer = new StreamWriter("demo.tre"))
+            using (StreamWriter writer = new StreamWriter(rootPath + ".tre"))
             {
                 WriteTree(new DirectoryInfo(rootPath), 0, writer);
             }
 
-            Console.WriteLine("wrote demo.tre");
+            Console.WriteLine("wrote " + rootPath + ".tre");
             Console.ReadKey();
         }
 
