@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\2026\\scummy\\src\\src.csproj": {}
+    "C:\\2026\\m2_w3\\src\\src.csproj": {}
   },
   "projects": {
-    "C:\\2026\\scummy\\src\\src.csproj": {
+    "C:\\2026\\m2_w3\\src\\src.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\2026\\scummy\\src\\src.csproj",
+        "projectUniqueName": "C:\\2026\\m2_w3\\src\\src.csproj",
         "projectName": "src",
-        "projectPath": "C:\\2026\\scummy\\src\\src.csproj",
+        "projectPath": "C:\\2026\\m2_w3\\src\\src.csproj",
         "packagesPath": "C:\\Users\\under\\.nuget\\packages\\",
-        "outputPath": "C:\\2026\\scummy\\src\\obj\\",
+        "outputPath": "C:\\2026\\m2_w3\\src\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\under\\AppData\\Roaming\\NuGet\\NuGet.Config"

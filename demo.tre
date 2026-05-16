@@ -1,8 +1,17 @@
-demo/
-├── readme.md
-├── src/
-│   ├── main.py
-│   └── utils/
-│       └── helper.py
-└── tests/
-    └── test_main.py
+# blender plugin layout
+basic-blender-python-addon/
+  __init__.py
+  operators.py
+  panels.py
+  README.md
+
+face-tracking-importer/
+  __init__.py
+  import_landmarks.py
+  rig_builder.py
+  panel.py
+
+asset-bulk-importer/
+  __init__.py
+  asset_panel.py
+  importers.py
