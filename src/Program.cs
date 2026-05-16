@@ -17,13 +17,16 @@ namespace TreeWriter
                 return;
             }
 
+            DirectoryInfo root = new DirectoryInfo(rootPath);
+            string outFile = root.Name + ".tre";
+
             //write tree
-            using (StreamWriter writer = new StreamWriter(rootPath + ".tre"))
+            using (StreamWriter writer = new StreamWriter(outFile))
             {
-                WriteTree(new DirectoryInfo(rootPath), 0, writer);
+                WriteTree(root, 0, writer);
             }
 
-            Console.WriteLine("wrote " + rootPath + ".tre");
+            Console.WriteLine("wrote " + outFile);
             Console.ReadKey();
         }
 
