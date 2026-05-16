@@ -8,7 +8,7 @@ namespace TreeWriter
         static void Main(string[] args)
         {
             Console.Write("path to scan (blank = current): ");
-            string input = Console.ReadLine();
+            string? input = Console.ReadLine(); // that ? gets me every time
             string rootPath = string.IsNullOrWhiteSpace(input) ? Directory.GetCurrentDirectory() : input;
 
             if (!Directory.Exists(rootPath))
